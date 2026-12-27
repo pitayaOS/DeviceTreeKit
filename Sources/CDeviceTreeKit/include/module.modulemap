@@ -1,0 +1,4 @@
+module CDeviceTreeKit {
+    header "CDeviceTreeKit.h"
+    export *
+}
